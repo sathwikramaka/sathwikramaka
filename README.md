@@ -8,7 +8,7 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 
 [![Open to research internships](https://img.shields.io/badge/Open_to-6--month_research_internship,_Jan–Jun_2027-2ea44f?style=flat-square)](mailto:sathvikramaka@gmail.com)
 [![Email](https://img.shields.io/badge/Email-sathvikramaka@gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:sathvikramaka@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sathwik_Ramaka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwik-ramaka-1ba40227a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sathwik_Ramaka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikramaka/)
 
 </div>
 
