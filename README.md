@@ -55,5 +55,5 @@ Where I actually am, not where I'd like to be:
 
 ### Certifications
 
-NASA ARSET — Fundamentals of Remote Sensing (Jan 2026)
-NASA ARSET — Hyperspectral Data for Land and Coastal Systems (Jan 2026)
+- NASA ARSET — Fundamentals of Remote Sensing (Jan 2026)
+- NASA ARSET — Hyperspectral Data for Land and Coastal Systems (Jan 2026)
