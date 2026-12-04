@@ -24,6 +24,7 @@ Team project (SpatioFarm, four members). My role: the ML pipeline, the Flask RES
 
 **[Solar Radiation Model Explorer](https://github.com/sathwikramaka/solar-radiation-model-explorer)** — Gujarat
 Comparative evaluation of 16 published temperature-based models for daily global solar radiation at Ahmedabad, Amreli and Okha (IMD data, 1985–2025), ranked by a global performance indicator across annual and four seasonal periods. The reference is a sunshine-based Ångström–Prescott estimate, not a pyranometer, and the study says so. Ships with a Streamlit dashboard that also runs the models on a user's own station file.
+Group project (six members).
 `Python` `pandas` `NumPy` `Streamlit` `pytest`
 
 **[Agrivoltaic Site Suitability Optimiser](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur)** — Jodhpur, Rajasthan
@@ -37,9 +38,9 @@ Team project (SpatioFarm, four members). My role: the Streamlit dashboard (`app.
 `Python` `Streamlit` `GeoPandas` `Folium` `OpenWeatherMap API`
 
 **[Soil Organic Carbon Mapping](https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand)** — Dhanolti, Uttarakhand
-Topsoil SOC over mountainous terrain: Random Forest on 27 Google Earth Engine covariates structured on the SCORPAN-E framework, with a prediction raster and an uncertainty raster from the spread across trees.
-R² 0.44 under random k-fold, which is optimistic for spatially autocorrelated soil data; spatial re-validation is pending. Written in R, co-authored with K. Yaswanthi.
-`R` `randomForest` `caret` `terra` `sf` `Google Earth Engine`
+Topsoil SOC over mountainous terrain from 80 field samples: Random Forest and a Random Forest + SVR blend on 27 Google Earth Engine covariates (SCORPAN-E framework), with a 30 m prediction raster and an uncertainty raster.
+The headline single-split R² of 0.44 did not survive checking. Over 50 repeated splits with feature selection redone inside each training set, mean R² is 0.06 for the Random Forest and 0.13 for the blend, and spatially blocked CV is negative, so the map holds inside the sampled watershed and should not be extrapolated beyond it. Written in R, co-authored with K. Yaswanthi.
+`R` `randomForest` `e1071` `caret` `terra` `sf` `Google Earth Engine`
 
 ---
 
