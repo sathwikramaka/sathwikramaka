@@ -27,31 +27,48 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 </tr>
 </table>
 
-**[Carbon Stock Estimation](https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana)** — Ludhiana, Punjab · [live dashboard](https://carbon-stock-estimation-ludhiana.streamlit.app/)
-Soil organic carbon stock and annual crop carbon fixation for every 250 m cell in the district (71,197 cells): **10.54 MtC** in the top 30 cm, with crop fixation of 3.34–3.89 MtC/yr reported separately as a flux, never added to the stock.
-The part worth reading is the validation. Random splits were replaced with spatial block cross-validation (R² 0.45 for SOC, 0.55 for NPP), and quantile random forests give 90% prediction intervals whose coverage was checked (93% / 89%). Every predictor was tested for reconstructability from coordinates alone; four climate covariates came back above R² 0.98 from latitude and longitude, so they were treated as position proxies, not physical drivers.
-Team project (SpatioFarm, four members). My role: the ML pipeline, the Flask REST API and the dashboard front end.
+#### [Carbon Stock Estimation](https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana) · Ludhiana, Punjab · [live dashboard](https://carbon-stock-estimation-ludhiana.streamlit.app/)
+
+Soil organic carbon stock and annual crop carbon fixation for all 71,197 cells (250 m) of the district: **10.54 MtC** in the top 30 cm, with crop fixation of 3.34–3.89 MtC/yr kept separate as a flux.
+
+- **Validation:** spatial block CV (R² 0.45 SOC, 0.55 NPP); quantile random forests give 90% prediction intervals with checked coverage (93% / 89%); four climate covariates flagged as coordinate proxies (R² > 0.98 from lat/lon) and treated as such.
+- **My role:** ML pipeline, Flask REST API and dashboard front end · team of four (SpatioFarm).
+
 `Python` `scikit-learn` `Google Earth Engine` `PostGIS` `MongoDB` `Flask` `Streamlit`
 
-**[Solar Radiation Model Explorer](https://github.com/sathwikramaka/solar-radiation-model-explorer)** — Gujarat
-Comparative evaluation of 16 published temperature-based models for daily global solar radiation at Ahmedabad, Amreli and Okha (IMD data, 1985–2025), ranked by a global performance indicator across annual and four seasonal periods. The reference is a sunshine-based Ångström–Prescott estimate, not a pyranometer, and the study says so. Ships with a Streamlit dashboard that also runs the models on a user's own station file.
-Group project (six members).
+#### [Solar Radiation Model Explorer](https://github.com/sathwikramaka/solar-radiation-model-explorer) · Gujarat
+
+16 published temperature-based models for daily global solar radiation, ranked by a Global Performance Indicator at Ahmedabad, Amreli and Okha (IMD, 1985–2025), annually and for four seasons. Includes a Streamlit dashboard that runs the models on a user's own station file.
+
+- **Caveat stated in the study:** the reference is a sunshine-based Ångström–Prescott estimate, not a pyranometer.
+- Group project · six members.
+
 `Python` `pandas` `NumPy` `Streamlit` `pytest`
 
-**[Agrivoltaic Site Suitability Optimiser](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur)** — Jodhpur, Rajasthan
-Ranked land for combined solar and agricultural use across 47.6 million pixels with multi-criteria decision analysis over six weighted criteria plus K-means clustering. The raster stage ran on PyTorch tensors on CUDA, which made full-district runs fast enough to iterate on.
-Team project (SpatioFarm, four members). My role: ML and spatial analysis.
+#### [Agrivoltaic Site Suitability Optimiser](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur) · Jodhpur, Rajasthan
+
+Where solar panels and crops can share land: multi-criteria scoring over six weighted criteria and K-means zoning across 47.6 million pixels, with the raster stage on PyTorch tensors on CUDA.
+
+- **My role:** ML and spatial analysis · team of four (SpatioFarm).
+
 `Python` `rasterio` `GeoPandas` `scikit-learn` `PyTorch/CUDA`
 
-**[FasalAlert](https://github.com/SpatioFarm/fasalalert)** — pan-India crop stress advisory
-Crop stress scoring from live weather anomalies against IMD climate normals and the ICAR crop calendar, shown as an interactive district choropleth.
-Team project (SpatioFarm, four members). My role: the Streamlit dashboard (`app.py`).
-`Python` `Streamlit` `GeoPandas` `Folium` `OpenWeatherMap API`
+#### [Soil Organic Carbon Mapping](https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand) · Dhanolti, Uttarakhand
 
-**[Soil Organic Carbon Mapping](https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand)** — Dhanolti, Uttarakhand
-Topsoil SOC over mountainous terrain from 80 field samples: Random Forest and a Random Forest + SVR blend on 27 Google Earth Engine covariates (SCORPAN-E framework), with a 30 m prediction raster and an uncertainty raster.
-The headline single-split R² of 0.44 did not survive checking. Over 50 repeated splits with feature selection redone inside each training set, mean R² is 0.06 for the Random Forest and 0.13 for the blend, and spatially blocked CV is negative, so the map holds inside the sampled watershed and should not be extrapolated beyond it. Written in R, co-authored with K. Yaswanthi.
+Topsoil SOC at 30 m from 80 field samples: Random Forest and a Random Forest + SVR blend on 27 Earth Engine covariates (SCORPAN-E), with prediction and uncertainty rasters.
+
+- **Validation:** the single-split R² of 0.44 did not hold up. Over 50 repeated splits with selection redone in each training set, mean R² is 0.06 (RF) and 0.13 (blend); spatially blocked CV is negative, so the map is valid inside the sampled watershed only.
+- Written in R · co-authored with K. Yaswanthi.
+
 `R` `randomForest` `e1071` `caret` `terra` `sf` `Google Earth Engine`
+
+#### [FasalAlert](https://github.com/SpatioFarm/fasalalert) · pan-India crop stress advisory
+
+Crop stress scores from live weather anomalies against IMD climate normals and the ICAR crop calendar, shown as an interactive district map.
+
+- **My role:** the Streamlit dashboard (`app.py`) · team of four (SpatioFarm).
+
+`Python` `Streamlit` `GeoPandas` `Folium` `OpenWeatherMap API`
 
 ---
 
