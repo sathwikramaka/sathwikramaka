@@ -25,6 +25,10 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 <td width="50%"><a href="https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur"><img src="assets/agrivoltaic.png" alt="Agrivoltaic Site Optimizer, Jodhpur"></a></td>
 <td width="50%"><a href="https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand"><img src="assets/soil.png" alt="Soil Organic Carbon Mapping, Uttarakhand"></a></td>
 </tr>
+<tr>
+<td width="50%"><a href="https://github.com/sathwikramaka/cotton-price-forecasting-amreli"><img src="assets/cotton.png" alt="Cotton Price Forecasting, Gujarat"></a></td>
+<td width="50%"></td>
+</tr>
 </table>
 
 #### [Carbon Stock Estimation](https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana) · Ludhiana, Punjab · [live dashboard](https://carbon-stock-estimation-ludhiana.streamlit.app/)
@@ -52,6 +56,15 @@ Where solar panels and crops can share land: multi-criteria scoring over six wei
 - **My role:** ML and spatial analysis · team of four (SpatioFarm).
 
 `Python` `rasterio` `GeoPandas` `scikit-learn` `PyTorch/CUDA`
+
+#### [Cotton Price Forecasting](https://github.com/sathwikramaka/cotton-price-forecasting-amreli) · Amreli & Rajkot, Gujarat
+
+Can statistical, machine-learning or deep-learning models beat "today = yesterday" for daily cotton prices? 15 years of AGMARKNET prices, 12 models (VECM, SARIMA(X), GARCH-X, XGBoost, MLP, GRU), two test periods.
+
+- **Result:** in the volatile period every model beats the naive forecast by 8–12%; in the calm period only XGBoost does significantly. Models are scored only on days with a real market quote, since filled days flatter every model.
+- Group project · three members.
+
+`Python` `statsmodels` `scikit-learn` `XGBoost` `TensorFlow`
 
 #### [Soil Organic Carbon Mapping](https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand) · Dhanolti, Uttarakhand
 
