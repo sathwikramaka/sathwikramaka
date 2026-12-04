@@ -22,12 +22,12 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 <td width="50%"><a href="https://github.com/sathwikramaka/solar-radiation-model-explorer"><img src="assets/solar.png" alt="Solar Radiation Model Explorer, Gujarat"></a></td>
 </tr>
 <tr>
+<td width="50%"><a href="https://github.com/sathwikramaka/cotton-price-forecasting-amreli"><img src="assets/cotton.png" alt="Cotton Price Forecasting, Gujarat"></a></td>
 <td width="50%"><a href="https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur"><img src="assets/agrivoltaic.png" alt="Agrivoltaic Site Optimizer, Jodhpur"></a></td>
-<td width="50%"><a href="https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand"><img src="assets/soil.png" alt="Soil Organic Carbon Mapping, Uttarakhand"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/sathwikramaka/cotton-price-forecasting-amreli"><img src="assets/cotton.png" alt="Cotton Price Forecasting, Gujarat"></a></td>
-<td width="50%"></td>
+<td width="50%"><a href="https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand"><img src="assets/soil.png" alt="Soil Organic Carbon Mapping, Uttarakhand"></a></td>
+<td width="50%"><a href="https://github.com/SpatioFarm/fasalalert"><img src="assets/fasalalert.png" alt="FasalAlert, crop stress advisory"></a></td>
 </tr>
 </table>
 
@@ -35,7 +35,7 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 
 Soil organic carbon stock and annual crop carbon fixation for all 71,197 cells (250 m) of the district: **10.54 MtC** in the top 30 cm, with crop fixation of 3.34–3.89 MtC/yr kept separate as a flux.
 
-- **Validation:** spatial block CV (R² 0.45 SOC, 0.55 NPP); quantile random forests give 90% prediction intervals with checked coverage (93% / 89%); four climate covariates flagged as coordinate proxies (R² > 0.98 from lat/lon) and treated as such.
+- **Validation:** spatial block CV (R² 0.45 SOC, 0.55 NPP); quantile random forests give 90% prediction intervals with checked coverage (89% SOC, 93% NPP); four interpolated climate layers proved reconstructible from lat/lon alone (R² ≥ 0.98) and were left out of the models.
 - **My role:** ML pipeline, Flask REST API and dashboard front end · team of four (SpatioFarm).
 
 `Python` `scikit-learn` `Google Earth Engine` `PostGIS` `MongoDB` `Flask` `Streamlit`
@@ -49,22 +49,22 @@ Soil organic carbon stock and annual crop carbon fixation for all 71,197 cells (
 
 `Python` `pandas` `NumPy` `Streamlit` `pytest`
 
-#### [Agrivoltaic Site Suitability Optimiser](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur) · Jodhpur, Rajasthan
-
-Where solar panels and crops can share land: multi-criteria scoring over six weighted criteria and K-means zoning across 47.6 million pixels, with the raster stage on PyTorch tensors on CUDA.
-
-- **My role:** ML and spatial analysis · team of four (SpatioFarm).
-
-`Python` `rasterio` `GeoPandas` `scikit-learn` `PyTorch/CUDA`
-
 #### [Cotton Price Forecasting](https://github.com/sathwikramaka/cotton-price-forecasting-amreli) · Amreli & Rajkot, Gujarat
 
-Can statistical, machine-learning or deep-learning models beat "today = yesterday" for daily cotton prices? 15 years of AGMARKNET prices, 12 models (VECM, SARIMA(X), GARCH-X, XGBoost, MLP, GRU), two test periods.
+Can statistical, machine-learning or deep-learning models beat "today = yesterday" for daily cotton prices? 15 years of AGMARKNET prices, 12 forecasting models (VECM, SARIMA(X), XGBoost, MLP, GRU and others) plus GARCH-X for volatility, two test periods.
 
 - **Result:** in the volatile period every model beats the naive forecast by 8–12%; in the calm period only XGBoost does significantly. Models are scored only on days with a real market quote, since filled days flatter every model.
 - Group project · three members.
 
 `Python` `statsmodels` `scikit-learn` `XGBoost` `TensorFlow`
+
+#### [Agrivoltaic Site Optimizer](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur) · Jodhpur, Rajasthan
+
+Where solar panels and crops can share land: six-criteria suitability scoring of 17 million cropland pixels at ~30 m, with K-means zoning and the raster stage on PyTorch tensors on CUDA. The top-20% zone covers about 2,920 km².
+
+- **My role:** ML and spatial analysis · team of four (SpatioFarm).
+
+`Python` `rasterio` `GeoPandas` `scikit-learn` `PyTorch/CUDA`
 
 #### [Soil Organic Carbon Mapping](https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand) · Dhanolti, Uttarakhand
 
