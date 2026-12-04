@@ -16,6 +16,17 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 
 ### Projects
 
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana"><img src="assets/ludhiana.png" alt="Carbon Stock Estimation, Ludhiana"></a></td>
+<td width="50%"><a href="https://github.com/sathwikramaka/solar-radiation-model-explorer"><img src="assets/solar.png" alt="Solar Radiation Model Explorer, Gujarat"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur"><img src="assets/agrivoltaic.png" alt="Agrivoltaic Site Optimizer, Jodhpur"></a></td>
+<td width="50%"><a href="https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand"><img src="assets/soil.png" alt="Soil Organic Carbon Mapping, Uttarakhand"></a></td>
+</tr>
+</table>
+
 **[Carbon Stock Estimation](https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana)** — Ludhiana, Punjab · [live dashboard](https://carbon-stock-estimation-ludhiana.streamlit.app/)
 Soil organic carbon stock and annual crop carbon fixation for every 250 m cell in the district (71,197 cells): **10.54 MtC** in the top 30 cm, with crop fixation of 3.34–3.89 MtC/yr reported separately as a flux, never added to the stock.
 The part worth reading is the validation. Random splits were replaced with spatial block cross-validation (R² 0.45 for SOC, 0.55 for NPP), and quantile random forests give 90% prediction intervals whose coverage was checked (93% / 89%). Every predictor was tested for reconstructability from coordinates alone; four climate covariates came back above R² 0.98 from latitude and longitude, so they were treated as position proxies, not physical drivers.
