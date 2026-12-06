@@ -58,13 +58,13 @@ Can statistical, machine-learning or deep-learning models beat "today = yesterda
 
 `Python` `statsmodels` `scikit-learn` `XGBoost` `TensorFlow`
 
-#### [Agrivoltaic Site Optimizer](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur) · Jodhpur, Rajasthan
+#### [Agrivoltaic Site Optimizer](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur) · Jodhpur, Rajasthan · [live dashboard](https://sathwikramaka.github.io/agrivoltaic-site-optimizer-jodhpur/)
 
-Where solar panels and crops can share land: six-criteria suitability scoring of 17 million cropland pixels at ~30 m, with K-means zoning and the raster stage on PyTorch tensors on CUDA. The top-20% zone covers about 2,920 km².
+Where solar panels and crops can share land: six-criteria suitability scoring of 17.0 million cropland cells at 30 m, ranked into five tiers and grouped into five K-means land zones. The Prime zone covers **2,891 km²**, mostly in the north-west around Phalodi; compared with all cropland it gets more sun, sits closer to the grid (2.1 vs 3.9 km) and more often faces south.
 
 - **My role:** ML and spatial analysis · team of four (SpatioFarm).
 
-`Python` `rasterio` `GeoPandas` `scikit-learn` `PyTorch/CUDA`
+`Python` `Earth Engine` `rasterio` `GeoPandas` `scikit-learn` `QGIS` `Leaflet`
 
 #### [Soil Organic Carbon Mapping](https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand) · Dhanolti, Uttarakhand
 
