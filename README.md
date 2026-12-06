@@ -75,13 +75,13 @@ Topsoil SOC at 30 m from 80 field samples: Random Forest and a Random Forest + S
 
 `R` `randomForest` `e1071` `caret` `terra` `sf` `Google Earth Engine`
 
-#### [FasalAlert](https://github.com/sathwikramaka/fasalalert) · pan-India crop stress advisory
+#### [FasalAlert](https://github.com/sathwikramaka/fasalalert) · pan-India crop stress advisory · [live dashboard](https://sathwikramaka.github.io/fasalalert/)
 
-Crop stress scores from live weather anomalies against IMD climate normals and the ICAR crop calendar, shown as an interactive district map.
+The last 30 days of weather in all 594 districts against IMD climate normals, scored for each crop at its growth stage from the ICAR crop calendar. In the 6 Nov – 5 Dec 2026 snapshot, **65** crop scores were High, 41 of them in Tamil Nadu, where the north-east monsoon brought about 109 mm against a 250 mm normal.
 
-- **My role:** the Streamlit dashboard (`app.py`) · team of four.
+- **My role:** the Streamlit app (`app.py`) and the dashboard · team of four.
 
-`Python` `Streamlit` `GeoPandas` `Folium` `OpenWeatherMap API`
+`Python` `Streamlit` `GeoPandas` `Folium` `Open-Meteo` `Leaflet`
 
 ---
 
