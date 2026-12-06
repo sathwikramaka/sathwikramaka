@@ -36,7 +36,7 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 Soil organic carbon stock and annual crop carbon fixation for all 71,197 cells (250 m) of the district: **10.54 MtC** in the top 30 cm, with crop fixation of 3.34–3.89 MtC/yr kept separate as a flux.
 
 - **Validation:** spatial block CV (R² 0.45 SOC, 0.55 NPP); quantile random forests give 90% prediction intervals with checked coverage (89% SOC, 93% NPP); four interpolated climate layers proved reconstructible from lat/lon alone (R² ≥ 0.98) and were left out of the models.
-- **My role:** ML pipeline, Flask REST API and dashboard front end · team of four (SpatioFarm).
+- **My role:** ML pipeline, Flask REST API and dashboard front end · team of four.
 
 `Python` `scikit-learn` `Google Earth Engine` `PostGIS` `MongoDB` `Flask` `Streamlit`
 
@@ -62,7 +62,7 @@ Can statistical, machine-learning or deep-learning models beat "today = yesterda
 
 Where solar panels and crops can share land: six-criteria suitability scoring of 17.0 million cropland cells at 30 m, ranked into five tiers and grouped into five K-means land zones. The Prime zone covers **2,891 km²**, mostly in the north-west around Phalodi; compared with all cropland it gets more sun, sits closer to the grid (2.1 vs 3.9 km) and more often faces south.
 
-- **My role:** ML and spatial analysis · team of four (SpatioFarm).
+- **My role:** ML and spatial analysis · team of three.
 
 `Python` `Earth Engine` `rasterio` `GeoPandas` `scikit-learn` `QGIS` `Leaflet`
 
@@ -75,11 +75,11 @@ Topsoil SOC at 30 m from 80 field samples: Random Forest and a Random Forest + S
 
 `R` `randomForest` `e1071` `caret` `terra` `sf` `Google Earth Engine`
 
-#### [FasalAlert](https://github.com/SpatioFarm/fasalalert) · pan-India crop stress advisory
+#### [FasalAlert](https://github.com/sathwikramaka/fasalalert) · pan-India crop stress advisory
 
 Crop stress scores from live weather anomalies against IMD climate normals and the ICAR crop calendar, shown as an interactive district map.
 
-- **My role:** the Streamlit dashboard (`app.py`) · team of four (SpatioFarm).
+- **My role:** the Streamlit dashboard (`app.py`) · team of four.
 
 `Python` `Streamlit` `GeoPandas` `Folium` `OpenWeatherMap API`
 
