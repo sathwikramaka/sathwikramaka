@@ -79,7 +79,7 @@ Topsoil SOC at 30 m from 80 field samples: Random Forest and a Random Forest + S
 
 The last 30 days of weather in all 594 districts, and in the areas under Pakistani and Chinese occupation, against the 2001–2025 normal for the same days from NASA POWER, scored for each crop at its growth stage from the ICAR crop calendar and mapped on India's official boundary. Heat and humidity count the days over each crop's limits beyond a normal year. In the 2 Nov – 1 Dec 2026 snapshot, **12** crop scores were High, all from a wet harvest: Andhra Pradesh and Telangana had about 139 mm of rain against 50 mm at the cotton and sugarcane harvest, and Dindigul and Karur in Tamil Nadu 228 mm against 133 mm at the sugarcane harvest. A warm November gave wheat in seven districts of Punjab and Haryana 16–23 days above its 28 °C limit, against 7–12 normally.
 
-- **My role:** the Streamlit app (`app.py`) and the dashboard · team of four.
+- **My role:** the live dashboard (a static Leaflet page on GitHub Pages, scored in Python) and the Streamlit app (`app.py`), which runs locally for any district and crop · team of four.
 
 `Python` `Streamlit` `GeoPandas` `Folium` `NASA POWER` `Leaflet`
 
