@@ -27,7 +27,7 @@ M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anan
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand"><img src="assets/soil.png" alt="Soil Organic Carbon Mapping, Uttarakhand"></a></td>
-<td width="50%"><a href="https://github.com/SpatioFarm/fasalalert"><img src="assets/fasalalert.png" alt="FasalAlert, crop stress advisory"></a></td>
+<td width="50%"><a href="https://github.com/sathwikramaka/fasalalert"><img src="assets/fasalalert.png" alt="FasalAlert, crop stress advisory"></a></td>
 </tr>
 </table>
 
