@@ -83,7 +83,7 @@ Can statistical, machine-learning or deep-learning models beat "today = yesterda
 
 #### [Agrivoltaic Site Optimizer](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur) · Jodhpur, Rajasthan · [live dashboard](https://sathwikramaka.github.io/agrivoltaic-site-optimizer-jodhpur/)
 
-Where solar panels and crops can share land: six-criteria suitability scoring of 17.0 million cropland cells at 30 m, ranked into five tiers and grouped into five K-means land zones. The Prime zone covers **2,891 km²**, mostly in the north-west around Phalodi; compared with all cropland it gets more sun, sits closer to the grid (2.1 vs 3.9 km) and more often faces south.
+Where solar panels and crops can share land: six-criteria suitability scoring of 17.0 million cropland cells at 30 m, each criterion on a fixed physical scale, ranked into five tiers and grouped into five K-means land zones. The Prime zone covers **2,898 km²** along the power-line network (1.0 vs 3.9 km to a line); sunlight varies only ~6% across the district, so it barely separates fields. 200 random re-weightings keep a median 85% of Prime cells Prime.
 
 - **My role:** ML and spatial analysis · team of three.
 
@@ -132,7 +132,7 @@ Where I actually am, not where I'd like to be:
 |---|---|
 | **Work independently** | Python, Google Earth Engine, pandas, NumPy, scikit-learn, GeoPandas, Rasterio, QGIS, PostGIS, Flask, Streamlit, Git |
 | **Working knowledge** | R, SQL, Sentinel-1/2, Landsat, MODIS, spectral indices, spatial cross-validation, leakage and proxy diagnostics |
-| **Learning now** | PyTorch for network training (so far used as a GPU array backend, not for deep learning), semantic segmentation on multispectral imagery, xarray/rioxarray |
+| **Learning now** | PyTorch for network training, semantic segmentation on multispectral imagery, xarray/rioxarray |
 
 ### Certifications
 
