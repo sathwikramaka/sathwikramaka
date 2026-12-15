@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/motion/cover.svg" width="100%" alt="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI. Cover image: soil organic carbon map of Ludhiana District, Punjab, at 250 m, from my carbon stock project.">
+<img src="assets/header.svg" width="100%" alt="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI. Satellite, weather and market data, turned into decisions for agriculture and climate.">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sathwikramaka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikramaka/)
 [![Email](https://img.shields.io/badge/Email-sathvikramaka@gmail.com-0B2545?style=flat-square&logo=gmail&logoColor=white)](mailto:sathvikramaka@gmail.com)
@@ -72,7 +72,6 @@ Can statistical, machine-learning or deep-learning models beat "today = yesterda
 
 - **Result:** in the volatile period every model beats the naive forecast by 8–12%; in the calm period only XGBoost does significantly. Models are scored only on days with a real market quote, since filled days flatter every model.
 - Group project · three members.
-
 - **Power BI:** a three-page interactive report on the same data (market overview, forecast accuracy, season heat map) — [`powerbi/`](https://github.com/sathwikramaka/cotton-price-forecasting-amreli/tree/main/powerbi).
 
 `Python` `statsmodels` `scikit-learn` `XGBoost` `TensorFlow` `Power BI`
@@ -140,11 +139,3 @@ Where I actually am, not where I'd like to be:
 - NASA ARSET — Fundamentals of Remote Sensing (Jan 2026)
 - NASA ARSET — Hyperspectral Data for Land and Coastal Systems (Jan 2026)
 
----
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathwikramaka/sathwikramaka/output/snake-dark.svg">
-  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/sathwikramaka/sathwikramaka/output/snake.svg">
-</picture>
-</div>

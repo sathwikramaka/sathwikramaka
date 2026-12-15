@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 1600 360" role="img" aria-label="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI">
+<rect width="1600" height="360" rx="16" fill="#0D1117"/>
+<clipPath id="r"><rect width="1600" height="360" rx="16"/></clipPath><g clip-path="url(#r)"><rect x="0" y="0" width="268" height="6" fill="#2EA043"/><rect x="267" y="0" width="268" height="6" fill="#F0B429"/><rect x="533" y="0" width="268" height="6" fill="#DB6D28"/><rect x="800" y="0" width="268" height="6" fill="#1F6FEB"/><rect x="1067" y="0" width="268" height="6" fill="#A371F7"/><rect x="1333" y="0" width="268" height="6" fill="#1AA3A3"/></g>
+<g font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif">
+<text x="72" y="150" font-size="60" font-weight="700" fill="#F0F3F6" letter-spacing="-1">Sathwik Ramaka</text>
+<text x="74" y="204" font-size="24" font-weight="600" fill="#C9D4E0">Data Science · Analytics · Machine Learning · Geo-AI</text>
+<text x="74" y="252" font-size="19" fill="#8B98A8">Satellite, weather and market data, turned into decisions for agriculture and climate.</text>
+<text x="74" y="306" font-size="15" fill="#6E7A89">M.Sc. Agriculture Analytics · DAU Gandhinagar · IIRS-ISRO Dehradun · Anand Agricultural University</text>
+</g></svg>
