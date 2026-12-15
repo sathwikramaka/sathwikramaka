@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI. Satellite, weather and market data, turned into decisions for agriculture and climate.">
+<img src="assets/header.svg" width="100%" alt="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI. A map of India marks where each project is: carbon stock in Ludhiana, soil carbon in Dhanolti, agrivoltaics in Jodhpur, cotton prices in Amreli and Rajkot, solar models at three Gujarat stations, and FasalAlert across all districts.">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sathwikramaka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikramaka/)
 [![Email](https://img.shields.io/badge/Email-sathvikramaka@gmail.com-0B2545?style=flat-square&logo=gmail&logoColor=white)](mailto:sathvikramaka@gmail.com)
