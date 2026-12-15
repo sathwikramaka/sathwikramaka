@@ -1,14 +1,13 @@
 <div align="center">
 
-## Sathwik Ramaka
+<img src="assets/motion/header.svg" width="100%" alt="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI. Satellite, weather and market data, turned into decisions for agriculture and climate.">
 
-**Machine learning on satellite imagery for soil, crop and land-use problems**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sathwikramaka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikramaka/)
+[![Email](https://img.shields.io/badge/Email-sathvikramaka@gmail.com-0B2545?style=flat-square&logo=gmail&logoColor=white)](mailto:sathvikramaka@gmail.com)
+[![Live dashboard](https://img.shields.io/badge/Live_dashboard-Carbon_Stock,_Ludhiana-21918C?style=flat-square&logo=streamlit&logoColor=white)](https://carbon-stock-estimation-ludhiana.streamlit.app/)
+[![Open to](https://img.shields.io/badge/Open_to-internships_from_Jan_2027-5EC962?style=flat-square)](mailto:sathvikramaka@gmail.com)
 
-M.Sc. Agriculture Analytics · DAU Gandhinagar × **IIRS-ISRO Dehradun** × Anand Agricultural University
-
-[![Open to research internships](https://img.shields.io/badge/Open_to-6--month_research_internship,_Jan–Jun_2027-2ea44f?style=flat-square)](mailto:sathvikramaka@gmail.com)
-[![Email](https://img.shields.io/badge/Email-sathvikramaka@gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:sathvikramaka@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sathwik_Ramaka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikramaka/)
+<a href="#stack"><img src="https://skillicons.dev/icons?i=py,r,postgres,mongodb,flask,sklearn,tensorflow,pytorch,git&perline=9" alt="Python, R, PostgreSQL, MongoDB, Flask, scikit-learn, TensorFlow, PyTorch, Git"></a>
 
 </div>
 
@@ -86,6 +85,7 @@ The last 30 days of weather in all 594 districts, and in the areas under Pakista
 ---
 
 ### Stack
+<a id="stack"></a>
 
 Where I actually am, not where I'd like to be:
 
@@ -99,3 +99,12 @@ Where I actually am, not where I'd like to be:
 
 - NASA ARSET — Fundamentals of Remote Sensing (Jan 2026)
 - NASA ARSET — Hyperspectral Data for Land and Coastal Systems (Jan 2026)
+
+---
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathwikramaka/sathwikramaka/output/snake-dark.svg">
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/sathwikramaka/sathwikramaka/output/snake.svg">
+</picture>
+</div>
