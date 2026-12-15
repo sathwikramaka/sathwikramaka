@@ -1,15 +1,20 @@
 <div align="center">
 
-<img src="assets/motion/header.svg" width="100%" alt="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI. Satellite, weather and market data, turned into decisions for agriculture and climate.">
+<img src="assets/motion/cover.svg" width="100%" alt="Sathwik Ramaka — Data Science, Analytics, Machine Learning, Geo-AI. Cover image: soil organic carbon map of Ludhiana District, Punjab, at 250 m, from my carbon stock project.">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sathwikramaka-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikramaka/)
 [![Email](https://img.shields.io/badge/Email-sathvikramaka@gmail.com-0B2545?style=flat-square&logo=gmail&logoColor=white)](mailto:sathvikramaka@gmail.com)
-[![Live dashboard](https://img.shields.io/badge/Live_dashboard-Carbon_Stock,_Ludhiana-21918C?style=flat-square&logo=streamlit&logoColor=white)](https://carbon-stock-estimation-ludhiana.streamlit.app/)
 [![Open to](https://img.shields.io/badge/Open_to-internships_from_Jan_2027-5EC962?style=flat-square)](mailto:sathvikramaka@gmail.com)
 
-<a href="#stack"><img src="https://skillicons.dev/icons?i=py,r,postgres,mongodb,flask,sklearn,tensorflow,pytorch,git&perline=9" alt="Python, R, PostgreSQL, MongoDB, Flask, scikit-learn, TensorFlow, PyTorch, Git"></a>
-
 </div>
+
+I build data products for agriculture and climate: district-scale maps from satellite and soil data, price forecasts that have to beat a naive benchmark, and dashboards people can use. M.Sc. Agriculture Analytics across DAU Gandhinagar, IIRS-ISRO Dehradun and Anand Agricultural University.
+
+**Try them live:**
+[Carbon stock dashboard](https://carbon-stock-estimation-ludhiana.streamlit.app/) ·
+[Agrivoltaic site optimizer](https://sathwikramaka.github.io/agrivoltaic-site-optimizer-jodhpur/) ·
+[FasalAlert crop-stress app](https://fasalalert-iirs.streamlit.app) ·
+[Cotton market Power BI report](https://github.com/sathwikramaka/cotton-price-forecasting-amreli/tree/main/powerbi)
 
 ---
 
@@ -30,6 +35,9 @@
 </tr>
 </table>
 
+<details>
+<summary><b>Carbon Stock Estimation</b> — Ludhiana, Punjab</summary>
+
 #### [Carbon Stock Estimation](https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana) · Ludhiana, Punjab · [live dashboard](https://carbon-stock-estimation-ludhiana.streamlit.app/)
 
 Soil organic carbon stock and annual crop carbon fixation for all 71,197 cells (250 m) of the district: **10.54 MtC** in the top 30 cm, with crop fixation of 3.34–3.89 MtC/yr kept separate as a flux.
@@ -38,6 +46,11 @@ Soil organic carbon stock and annual crop carbon fixation for all 71,197 cells (
 - **My role:** ML pipeline, Flask REST API and dashboard front end · team of four.
 
 `Python` `scikit-learn` `Google Earth Engine` `PostGIS` `MongoDB` `Flask` `Streamlit`
+
+</details>
+
+<details>
+<summary><b>Solar Radiation Model Explorer</b> — Gujarat</summary>
 
 #### [Solar Radiation Model Explorer](https://github.com/sathwikramaka/solar-radiation-model-explorer) · Gujarat
 
@@ -48,6 +61,11 @@ Soil organic carbon stock and annual crop carbon fixation for all 71,197 cells (
 
 `Python` `pandas` `NumPy` `Streamlit` `pytest`
 
+</details>
+
+<details>
+<summary><b>Cotton Price Forecasting</b> — Amreli & Rajkot, Gujarat</summary>
+
 #### [Cotton Price Forecasting](https://github.com/sathwikramaka/cotton-price-forecasting-amreli) · Amreli & Rajkot, Gujarat
 
 Can statistical, machine-learning or deep-learning models beat "today = yesterday" for daily cotton prices? 15 years of AGMARKNET prices, 12 forecasting models (VECM, SARIMA(X), XGBoost, MLP, GRU and others) plus GARCH-X for volatility, two test periods.
@@ -55,7 +73,14 @@ Can statistical, machine-learning or deep-learning models beat "today = yesterda
 - **Result:** in the volatile period every model beats the naive forecast by 8–12%; in the calm period only XGBoost does significantly. Models are scored only on days with a real market quote, since filled days flatter every model.
 - Group project · three members.
 
-`Python` `statsmodels` `scikit-learn` `XGBoost` `TensorFlow`
+- **Power BI:** a three-page interactive report on the same data (market overview, forecast accuracy, season heat map) — [`powerbi/`](https://github.com/sathwikramaka/cotton-price-forecasting-amreli/tree/main/powerbi).
+
+`Python` `statsmodels` `scikit-learn` `XGBoost` `TensorFlow` `Power BI`
+
+</details>
+
+<details>
+<summary><b>Agrivoltaic Site Optimizer</b> — Jodhpur, Rajasthan</summary>
 
 #### [Agrivoltaic Site Optimizer](https://github.com/sathwikramaka/agrivoltaic-site-optimizer-jodhpur) · Jodhpur, Rajasthan · [live dashboard](https://sathwikramaka.github.io/agrivoltaic-site-optimizer-jodhpur/)
 
@@ -64,6 +89,11 @@ Where solar panels and crops can share land: six-criteria suitability scoring of
 - **My role:** ML and spatial analysis · team of three.
 
 `Python` `Earth Engine` `rasterio` `GeoPandas` `scikit-learn` `QGIS` `Leaflet`
+
+</details>
+
+<details>
+<summary><b>Soil Organic Carbon Mapping</b> — Dhanolti, Uttarakhand</summary>
 
 #### [Soil Organic Carbon Mapping](https://github.com/sathwikramaka/soil-carbon-mapping-uttarakhand) · Dhanolti, Uttarakhand
 
@@ -74,6 +104,11 @@ Topsoil SOC at 30 m from 80 field samples: Random Forest and a Random Forest + S
 
 `R` `randomForest` `e1071` `caret` `terra` `sf` `Google Earth Engine`
 
+</details>
+
+<details>
+<summary><b>FasalAlert</b> — pan-India crop stress advisory</summary>
+
 #### [FasalAlert](https://github.com/sathwikramaka/fasalalert) · pan-India crop stress advisory · [live dashboard](https://fasalalert-iirs.streamlit.app) · [static map](https://sathwikramaka.github.io/fasalalert/)
 
 The last 30 days of weather in all 594 districts, and in the areas under Pakistani and Chinese occupation, against the 2001–2025 normal for the same days from NASA POWER, scored for each crop at its growth stage from the ICAR crop calendar and mapped on India's official boundary. Heat and humidity count the days over each crop's limits beyond a normal year. In the 2 Nov – 1 Dec 2026 snapshot, **12** crop scores were High, all from a wet harvest: Andhra Pradesh and Telangana had about 139 mm of rain against 50 mm at the cotton and sugarcane harvest, and Dindigul and Karur in Tamil Nadu 228 mm against 133 mm at the sugarcane harvest. A warm November gave wheat in seven districts of Punjab and Haryana 16–23 days above its 28 °C limit, against 7–12 normally.
@@ -82,10 +117,15 @@ The last 30 days of weather in all 594 districts, and in the areas under Pakista
 
 `Python` `Streamlit` `GeoPandas` `Folium` `NASA POWER` `Leaflet`
 
+</details>
+
 ---
 
 ### Stack
 <a id="stack"></a>
+
+<a href="#stack"><img src="https://skillicons.dev/icons?i=py,r,postgres,mongodb,flask,sklearn,tensorflow,pytorch,git&perline=9" alt="Python, R, PostgreSQL, MongoDB, Flask, scikit-learn, TensorFlow, PyTorch, Git"></a>
+
 
 Where I actually am, not where I'd like to be:
 
